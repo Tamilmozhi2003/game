@@ -8,5 +8,8 @@ export default defineConfig({
     react(),
     babel({ presets: [reactCompilerPreset()] })
   ],
-   base: '/game/',
+  base: '/game/',
+  build: {
+    cssMinify: 'esbuild',
+  },
 })
